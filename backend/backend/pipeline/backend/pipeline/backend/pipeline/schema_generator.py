@@ -2,5 +2,31 @@ def generate(data):
 
     return {
 
-        "ui":"generated"
+        "ui":{
+
+            "pages":[
+                "dashboard"
+            ]
+        },
+
+        "api":{
+
+            "/login":"POST"
+        },
+
+        "database":{
+
+            "users":[
+                "id",
+                "email"
+            ]
+        },
+
+        "auth":{
+
+            "admin":[
+                "all"
+            ]
+        }
+
     }
